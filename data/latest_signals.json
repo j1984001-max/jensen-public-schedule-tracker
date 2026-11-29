@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T00:14:35.150062+00:00",
+  "generatedAt": "2026-11-29T02:44:38.528398+00:00",
   "lookbackDays": 30,
   "notice": "自動抓取公開來源產生的訊號；高可信直接進正式時間線，低可信會標注，不代表即時位置。",
-  "publishedToTimeline": 7,
+  "publishedToTimeline": 8,
   "signals": [
     {
       "id": "393b1eb31c42",
@@ -25,7 +25,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點 - 鉅亨網 黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點 鉅亨網",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "0aadab7eaa01",
@@ -48,7 +48,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia - Korea JoongAng Daily Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "fd3f53e24585",
@@ -71,7 +71,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang tells staff that Nvidia doesn't need a succession plan - CNBC Jensen Huang tells staff that Nvidia doesn't need a succession plan CNBC",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "74ed5539a714",
@@ -94,7 +94,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC - CNBC Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC CNBC",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "9a36f1ce4dde",
@@ -117,17 +117,17 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳在南韓人設全崩！昔炸雞高峰會、 帶老婆上綜藝放閃韓國人真實反應曝光 - Storm.mg 黃仁勳在南韓人設全崩！昔炸雞高峰會、 帶老婆上綜藝放閃韓國人真實反應曝光 Storm.mg",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
-      "id": "e11f3a6a5e63",
+      "id": "f6aafa65e8fa",
       "status": "low-confidence",
       "category": "媒體公開行程候選",
-      "confidence": 55,
+      "confidence": 64,
       "sourceName": "Google News: 黃仁勳 韓國",
       "sourceType": "新聞彙整",
-      "title": "黃仁勳認偷吃！訪韓抱美女「開黃腔」黑歷史遭挖全網炸鍋 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU1d2dlFTVUh6X2ZIRDBqNlk1aU1jenpZV2pqRUgxS191RHByVHlaYUwtMmQwWUN2R2RybWY1QW9JTFI1QmdJRVU4Y2hMVnJYMzFLWWZGR2NzR0NvT3pQSmY4ZXQ2ZENTY1hNRTRHNXF1RFVPaWJvVGVpZ3JaTVJrZ1lMSm9OVXh0bmJwamdNN3lSbG44OFZBdFBkUHBEeUQwTERLNkxsOUc4Y1Bqa2dZVnAwamdaNkFacUFXRDdmY0xLOFBBaHJxVXlmajBxQ0pCR1U1Wkpzb2VYMVZ4Qi1hMG9sUUJBbTRkQ2RzaUVsTjdMUjRMVUluemZ6ZVRoMlVqRzFmNXJtcmlzV3ltYi00YkpjZ04zZHR5UnZxeV9oRklUd3B2WlJSMXJUYWtGYzR4d1lxd2VweDQ5Q0FQMFBSbHcwWC1HT2dZdy01c2xZalBxejdPWkY2MmZRTFFFTzNLTFBRQjFtZW9WaXM?oc=5",
+      "title": "黃仁勳出軌｜訪韓黑歷史被挖 貼臉擁抱女主持開黃腔「我槍太強」 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPdnNuR0N0d0wwSm9zSHpMdEZfVUg0V01zdWdJa1c2dnh0a216eWZkeXpWOVdEdmNadXlZd05uY3o0VmFBVzhfUUVPdWRfQWNRcFhXUXYwRjlxMTdTdXRqSlhsbmRKRTBFMmIzcHRaUlBVVkpIODAzX2FWbjFoaGNGNUd1bTF6WUIzd2M1aEFDNHkwREttekc5N1VwTWttRTJtSHlYSkFVZ29nSmhwVWxyS013VjU1SkhVZEk0emtJM1VGT0dYQWkwWGptNzFiZEFBRXVRY2ctNGdrbzRIOUYwQ3Vnak82c015akdnUjVXTlMzSjA2LUppMVhYS2V1NXpXbndVTWJVMUVvTUxIWExoZDFhSE5vX254aXZrOS1JeHh1TmNvYkM5Z1g0eVRudWc1RDdnRzB1ZGh5bEVyelowMWh4SFdPcDREbDltZGE3RVNZY1NYOTdTSEgza1RRQjR0MnZlSktqay1CNk9paW9RaVJ4b05RRkVmOElJSE9UNGgtVXVhSU81ZnB2aERsbHZYd2VJa295QUJwQWNJRzZ5ZkFxRlhjU1dVQ183cVN5UEVFdw?oc=5",
       "publishedAt": "2026-11-10T08:00:00+00:00",
       "detectedDates": [],
       "matchedKeywords": [
@@ -136,15 +136,11 @@
       "matchedEventKeywords": [
         "訪韓"
       ],
-      "privacyReviewFlags": [
-        "吃"
-      ],
+      "privacyReviewFlags": [],
       "blockedPrivacyFlags": [],
-      "publicContextFlags": [
-        "吃"
-      ],
-      "summary": "黃仁勳認偷吃！訪韓抱美女「開黃腔」黑歷史遭挖全網炸鍋 - Yahoo新聞 黃仁勳認偷吃！訪韓抱美女「開黃腔」黑歷史遭挖全網炸鍋 Yahoo新聞",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "publicContextFlags": [],
+      "summary": "黃仁勳出軌｜訪韓黑歷史被挖 貼臉擁抱女主持開黃腔「我槍太強」 - 香港01 黃仁勳出軌｜訪韓黑歷史被挖 貼臉擁抱女主持開黃腔「我槍太強」 香港01",
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "ad78f352e441",
@@ -167,7 +163,30 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang's Korean TV appearance with wife resurfaces amid affair scandal - The Korea Times Jensen Huang's Korean TV appearance with wife resurfaces amid affair scandal The Korea Times",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
+    },
+    {
+      "id": "2f15abe0505a",
+      "status": "low-confidence",
+      "category": "媒體公開行程候選",
+      "confidence": 64,
+      "sourceName": "Google News: 黃仁勳 韓國",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳之女突然取消訪韓 理由是「家庭因素」 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvVENFVkF3NDI0eFdLbHgtUnVTNWhOMDgxczhfb0RiWF9oamZCakRHci05TTBWSnZkclcxSkZaQmt0clpIcG9Gd2dzUVFVdGM?oc=5",
+      "publishedAt": "2026-11-08T08:00:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [
+        "訪韓"
+      ],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳之女突然取消訪韓 理由是「家庭因素」 - 鉅亨網 黃仁勳之女突然取消訪韓 理由是「家庭因素」 鉅亨網",
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "7ee57794386a",
@@ -188,7 +207,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "不是黃仁勳！網傳投票日「搭同款座機回台灣」引揣測 - Yahoo股市 不是黃仁勳！網傳投票日「搭同款座機回台灣」引揣測 Yahoo股市",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "8aaec82afde2",
@@ -215,7 +234,7 @@
       ],
       "publicContextFlags": [],
       "summary": "黃仁勳悄悄來台了？同型私人專機現身松山機場 輝達尚未證實引爆猜測 - Yahoo股市 黃仁勳悄悄來台了？同型私人專機現身松山機場 輝達尚未證實引爆猜測 Yahoo股市",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "a2b9bca6cb59",
@@ -236,7 +255,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳復職也沒用？科技股11月跌幅4年最慘 投資大戶：川普出面招反效果 - UDN 黃仁勳復職也沒用？科技股11月跌幅4年最慘 投資大戶：川普出面招反效果 UDN",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "748ff97850b4",
@@ -257,7 +276,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳11天驚魂後重掌輝達！金融時報揭1大危機未解 - 自由財經 黃仁勳11天驚魂後重掌輝達！金融時報揭1大危機未解 自由財經",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "1925ebbdce47",
@@ -278,7 +297,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳重掌 CEO 後第一個重磅政策 輝達傳停止出貨東南亞四國 - 經濟日報 黃仁勳重掌 CEO 後第一個重磅政策 輝達傳停止出貨東南亞四國 經濟日報",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "3e73fd2cf263",
@@ -299,7 +318,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "川普政府如何判定黃仁勳不構成國安威脅？《路透》揭評估內幕 - 鉅亨網 川普政府如何判定黃仁勳不構成國安威脅？《路透》揭評估內幕 鉅亨網",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "c7781f9115d1",
@@ -320,7 +339,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "LTN經濟通》台積電壓制南韓雙雄？黃仁勳回歸後的大計 - 自由財經 LTN經濟通》台積電壓制南韓雙雄？黃仁勳回歸後的大計 自由財經",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "4db3a6b4ebe9",
@@ -341,28 +360,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "‘I just don’t know the rules anymore’: Nvidia and Jensen Huang’s mockery of modern HR - HR Dive ‘I just don’t know the rules anymore’: Nvidia and Jensen Huang’s mockery of modern HR HR Dive",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
-    },
-    {
-      "id": "d9635571b748",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳 韓國",
-      "sourceType": "新聞彙整",
-      "title": "【Amy & Dr. Chip】黃仁勳回來了 南韓AI業界太依賴仍憂心？ - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3pNVWx4QW9CLURmQXY5MVNHeGVhSWhqVWxHTm5rcS1xWVZYLUJFMlBjTG50LUx2VjJCY2YzWmdzZFBLd0FQVkJOdXVaT21lNGVhcnZuLUYtcWMzOUpmd1FHRk1zU3JpamZpVTFSZE9ySFBRTVViaC0wTTVVQmNxNU41QUdWOVdpUmRvNWln?oc=5",
-      "publishedAt": "2026-11-25T18:07:35+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "【Amy & Dr. Chip】黃仁勳回來了 南韓AI業界太依賴仍憂心？ - DIGITIMES 【Amy & Dr. Chip】黃仁勳回來了 南韓AI業界太依賴仍憂心？ DIGITIMES",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "9e116f067ed2",
@@ -383,18 +381,18 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback Forbes",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
-      "id": "bccf076c7d93",
+      "id": "cf9ce4ff1cde",
       "status": "source-only",
       "category": "公開提及",
       "confidence": 48,
       "sourceName": "Google News: 黃仁勳 韓國",
       "sourceType": "新聞彙整",
-      "title": "黃仁勳回歸暫鬆口氣 三星、SK海力士仍須擺脫NVIDIA依賴？ - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUhfdEVMR1VYNVRlQXN3Yi13UzdHdUlVZWstU090RnVCamtTb2oxY2RwajdUTlA0S0lPajVsNDM3amd3TTlTSm02cGpZQXAzNVBVOUNKay1zeWRmOS1FYm5SUVlhOExNUllKMzV4UzdFamEwa3FOREFtQkRIRnY1NTlOTUk4R1VTV3dYSHZn?oc=5",
-      "publishedAt": "2026-11-25T10:19:51+00:00",
+      "title": "黃仁勳回歸效應兩天就退燒，韓國KOSPI 5000點關卡拉鋸，專家：可轉向機器人與非半導體族群 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5ZUdVZV9faWkwRjhrVFl3MS1OUzVoRm8xODA0bzJ6M1pmdTRmUExhUzMwdmgtYlB1MDdja1N4Mkg2aDIwcEhhZUd4dEYzaG1vMHhmMU1EWDYyTnZfYWcwZHZZSVBZZkUzN2NHRDJVYkxWOFhKVFpaLVJn?oc=5",
+      "publishedAt": "2026-11-25T06:56:00+00:00",
       "detectedDates": [],
       "matchedKeywords": [
         "黃仁勳"
@@ -403,50 +401,8 @@
       "privacyReviewFlags": [],
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
-      "summary": "黃仁勳回歸暫鬆口氣 三星、SK海力士仍須擺脫NVIDIA依賴？ - DIGITIMES 黃仁勳回歸暫鬆口氣 三星、SK海力士仍須擺脫NVIDIA依賴？ DIGITIMES",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
-    },
-    {
-      "id": "b884078a00f7",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳 韓國",
-      "sourceType": "新聞彙整",
-      "title": "「黃仁勳效應」重挫AI信心 三星、SK 海力士慘跌逾9％ 韓股創10個月新低 - 信傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2b0RPQ0p3UHRMS2NlMm5CZTN3SloxMGVTVEJpRzFwb25faXJXMVZSSU1NOElIeHNXRk84d0dUOTQ5WUt1ZEVEOHBuZzRndjJYdTBmUklYamt5Zw?oc=5",
-      "publishedAt": "2026-11-25T09:10:53+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "「黃仁勳效應」重挫AI信心 三星、SK 海力士慘跌逾9％ 韓股創10個月新低 - 信傳媒 「黃仁勳效應」重挫AI信心 三星、SK 海力士慘跌逾9％ 韓股創10個月新低 信傳媒",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
-    },
-    {
-      "id": "1a42ce4b5720",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳 韓國",
-      "sourceType": "新聞彙整",
-      "title": "KOSPI「黃仁勳行情」一日回吐，專家籲韓國股市穩定基金提前進場 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PRlc4ZzhsdndqNUNNTlFzczdqUjRWMjZZc2tra0xHVDV2aS13ZG9INTdVV3M3bkFKbTBJa19ZOWhPODFVRWNhMm9STk5IUzk1XzZOV1lCV3gzM2RzWTRWRjJ0ODJLRmY3bUhlRDh3cUk1UmUzbHVfcWFB?oc=5",
-      "publishedAt": "2026-11-25T05:35:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "KOSPI「黃仁勳行情」一日回吐，專家籲韓國股市穩定基金提前進場 - BigGo 財經 KOSPI「黃仁勳行情」一日回吐，專家籲韓國股市穩定基金提前進場 BigGo 財經",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "summary": "黃仁勳回歸效應兩天就退燒，韓國KOSPI 5000點關卡拉鋸，專家：可轉向機器人與非半導體族群 - BigGo 財經 黃仁勳回歸效應兩天就退燒，韓國KOSPI 5000點關卡拉鋸，專家：可轉向機器人與非半導體族群 BigGo 財經",
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "b4a2feec495a",
@@ -467,7 +423,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang Boost Fades Fast as Taiwan Stocks Tumble 8% - Bloomberg.com Jensen Huang Boost Fades Fast as Taiwan Stocks Tumble 8% Bloomberg.com",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "c651b5e37373",
@@ -488,7 +444,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips - CNBC Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips CNBC",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "d46149720abf",
@@ -509,7 +465,28 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Opinion | Why They Had to Bring Jensen Huang Back - The New York Times Opinion | Why They Had to Bring Jensen Huang Back The New York Times",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
+    },
+    {
+      "id": "8a951fa8fc1a",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: Jensen Huang",
+      "sourceType": "新聞彙整",
+      "title": "Why Trump believed he needed to get Jensen Huang back on top at Nvidia - PBS",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHVnamlXQVRuX1lscHU3VWY4dGp3NmNlZjBDOXBWZVJJUmVHbTVIRTlsTUlITGV3andJbXlkTUlydk9ZY2t1eHJWVWdSRTUxQ2EtLWFaOG00bWhXWlFPeEtsSzNLWGJuMTFMY2t6b3dlSG82THplWVlOV2xrbms2RktCT0hDVmdsWFI0T012MHFaZ1FDVDVwQXhmMFVaZUFQQUtVR25JZWdLUF9z0gGyAUFVX3lxTFBkSEdQdlduR3lFal9WbTV6U0lGV0RJdHNyVkpIV2lyaEN1eEEyMm0yNS1hZG9tNURNU3RTcEVReWVGU3hWeTE0S2lwWVE3a0FNRGY4c28zMXp4SXBJWjl0MnNWSFVRSHp4RnJLMFF0bnVCZC11eTVQSGt1NDNqNFpsdTZSd05vWTlRdUdRbi1sMHN6d3FsVGxZd25JV2xTV0xyQVJEVUpSS2gtUXlZaUltdEE?oc=5",
+      "publishedAt": "2026-11-24T15:18:48+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "Why Trump believed he needed to get Jensen Huang back on top at Nvidia - PBS Why Trump believed he needed to get Jensen Huang back on top at Nvidia PBS",
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     },
     {
       "id": "90124dcae367",
@@ -530,7 +507,28 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia brought Jensen Huang back. But the investigations aren’t over - CNBC Nvidia brought Jensen Huang back. But the investigations aren’t over CNBC",
-      "capturedAt": "2026-11-29T00:14:35.150073+00:00"
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
+    },
+    {
+      "id": "fc564ff116b3",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳 韓國",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳效應 SK海力士盤中大漲逾11% - PChome Online 股市",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWNOVXhIRTVwMlNadlRSV1JQN0hGaDFfaVFYUmFyXzN5anpWclVCTm9EZ1ZBSFAybW1SX1AzWUR6YnRQY3hLS3ZPY0NNMDZzSGZDTkJHbk5mVnRkY29XalJ2QUtJMkU3YVRfbktEOGhsZzExa21ZQThiVTktak9lRA?oc=5",
+      "publishedAt": "2026-11-24T11:47:12+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳效應 SK海力士盤中大漲逾11% - PChome Online 股市 黃仁勳效應 SK海力士盤中大漲逾11% PChome Online 股市",
+      "capturedAt": "2026-11-29T02:44:38.528414+00:00"
     }
   ],
   "errors": [
