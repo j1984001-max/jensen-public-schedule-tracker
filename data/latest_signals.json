@@ -1,55 +1,54 @@
 {
-  "generatedAt": "2026-12-03T21:15:42.868182+00:00",
+  "generatedAt": "2026-12-04T02:37:14.050359+00:00",
   "lookbackDays": 30,
   "notice": "自動抓取公開來源產生的訊號；高可信直接進正式時間線，低可信會標注，不代表即時位置。",
-  "publishedToTimeline": 10,
+  "publishedToTimeline": 6,
   "signals": [
     {
-      "id": "491aa339728c",
+      "id": "e47c43b4b356",
       "status": "low-confidence",
       "category": "媒體公開行程候選",
       "confidence": 64,
       "sourceName": "Google News: 黃仁勳",
       "sourceType": "新聞彙整",
-      "title": "黃仁勳出席公開聽證 美議員轟「為了中國生意 一再對美國人民說謊」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPeXR4LW1hN25wV3JzMnMxT2doTEs3VFRXdXV5enl4QkZwSGl3NW9IMjMtY2xVTmlya0pVc2lrbGZzVGpiZ2hWdmxteWpqOGRFQTlSNDhzaXFGWHY4MW5DUm1IeFRvRmh4N291UzlDWDFzR3U0aXJHdzNUNkVOcVNfVFBoZlhET3FlWFFNeUREQ3pHOUhZVElJTHh2MFhBbFFYTWVsenNGSUI1RzlfbmZvdFYzQUxTTEVYd3B2TjFJTloxUGNEckNNNk5GV044dE9PcXNsU0ZDN1FDcXd6anp1TEo3clpnaGNKVktnQzNiVHFyT0Rmc0tYQmtzYjRCVHlYakRlMkNmb3NjV21PZXJiak5pQ1ZPV0tsbHEwVjFuTTJoa2w1eEhLcHpQbUY1bkdkQW5BWi1lNWZjcmJmVnFpbkJjbi1maF9jNmRKd1Z0dk14cUpBQVpTQmlGYU9wZThBTGRBTHpfUktNd05kd0ItQW5ic0tsLXJKaGRVWXN0d0NfUXFmXzI1X1ZUMFRTalJhRWU4b2RqZFZrNlJFMEFZM1U5NEZDMktxaVZXV1JFall1UklMNFJqVHF1OUY2MU41QlBvX09B?oc=5",
-      "publishedAt": "2026-12-03T15:28:08+00:00",
+      "title": "黃仁勳抵達國會山莊了... - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXWUdqd21ydDN3V1U3RVdTX1ZWYXBKZzJZdFk2dXEyNlRZTzFCUWtVLUxuaUs3NTBYZ0xIY05weHBzVHIzMHpsSWJyUnFPOVJ6Q3REYnc0NWxCd9IBX0FVX3lxTE8xZnJxV28yUFZnTDJlMmRHOVpDcHJrS1VXcnlBTlJaYjFIVms5WUlrWkZCRU1PUGE0NWoxcnFrdjduS1FDdTFYS29rbDI0al83ZWRLYWVsclJjdTU0aDk0?oc=5",
+      "publishedAt": "2026-12-01T13:57:31+00:00",
       "detectedDates": [],
       "matchedKeywords": [
         "黃仁勳"
       ],
       "matchedEventKeywords": [
-        "出席"
+        "抵達"
       ],
       "privacyReviewFlags": [],
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
-      "summary": "黃仁勳出席公開聽證 美議員轟「為了中國生意 一再對美國人民說謊」 - Yahoo股市 黃仁勳出席公開聽證 美議員轟「為了中國生意 一再對美國人民說謊」 Yahoo股市",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "summary": "黃仁勳抵達國會山莊了... - 經濟日報 黃仁勳抵達國會山莊了... 經濟日報",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
-      "id": "a6c7eb5340ff",
+      "id": "1e082741c40a",
       "status": "low-confidence",
       "category": "媒體公開行程候選",
       "confidence": 64,
-      "sourceName": "Google News: Jensen Huang",
+      "sourceName": "Google News: 黃仁勳 韓國",
       "sourceType": "新聞彙整",
-      "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGRJZHBpT1ZmUXNneXIzWFRRWnQwNHA4ME9IeEd0WWNUWFhFYUFXVW9xX1RMOU9vUmxCcDNIMEFnby1KLW1OdFNucjhMbWxLeW45a0lwVTNzRzhNdHliempjdDA4Q0tnYU1zdWxJRDdVZGEzNUNRa2NvWU1qQlBNNmVRaWtydEVqb2J2ZWdR?oc=5",
-      "publishedAt": "2026-12-02T18:55:01+00:00",
+      "title": "輝達GTC、聽證會與出口數據齊聚，韓國股市迎「黃仁勳週」嚴陣以待 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80ZWtCa29Pa0VYdy1RT0I3VldVbHJ5NjJDQkRxZE1qX2N0NlhHZF9BUkwxd3hBR2tyLXpNRkxPQnpPaGdVbXlpLTVGdHFtUm1TRG50b0FpMFV6QTZVWkhRWlMwMTVqUDl0emRyOGc5XzRxZTdhUVpLSWJ3?oc=5",
+      "publishedAt": "2026-11-28T21:25:00+00:00",
       "detectedDates": [],
       "matchedKeywords": [
-        "Jensen Huang"
+        "黃仁勳"
       ],
       "matchedEventKeywords": [
-        "conference",
         "GTC"
       ],
       "privacyReviewFlags": [],
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
-      "summary": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference - The New York Times Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference The New York Times",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "summary": "輝達GTC、聽證會與出口數據齊聚，韓國股市迎「黃仁勳週」嚴陣以待 - BigGo 財經 輝達GTC、聽證會與出口數據齊聚，韓國股市迎「黃仁勳週」嚴陣以待 BigGo 財經",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "fd3f53e24585",
@@ -72,54 +71,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang tells staff that Nvidia doesn't need a succession plan - CNBC Jensen Huang tells staff that Nvidia doesn't need a succession plan CNBC",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "b9a24e48c776",
-      "status": "low-confidence",
-      "category": "媒體公開行程候選",
-      "confidence": 64,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGLU9yX2djdGRQV01hM0llUENSZ0U3a1YzQU1WdWx5Z0dMMVJGUFduWkhJTjBxOHVVeE9SN1lyaE1sNjdJYWVENzhrRUJ2cXNUZEZHaUpRUHE0UXM?oc=5",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang"
-      ],
-      "matchedEventKeywords": [
-        "CES"
-      ],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang - BBC Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang BBC",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "a851383a7da5",
-      "status": "low-confidence",
-      "category": "媒體公開行程候選",
-      "confidence": 64,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "EXCLUSIVE: Former Nvidia CEO Huang had a relationship with a second employee, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3otVnY4ZXphd1g5Q0REOVlqY3c1WXBMSmMtNThTbGlaRGVkVkZXZml1RHlEN3djZXRMT0pSTnJ6c3JiZ0tOdVRRekpJUlBfRV92ZEFEUU9GVU5XZHBYVmotRjFpcExuaER3S1BUaF90UWFaRnVBcFlHazgzOXBSWXJfN1RMSFNrcWY2TVRkQmVTYkNHUUhMeHAyM1huRXItSVhKZU95Q2wyTmg1MnlZcGduR01vdzFBcmpiVA?oc=5",
-      "publishedAt": "2026-11-13T08:00:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [
-        "CES"
-      ],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "EXCLUSIVE: Former Nvidia CEO Huang had a relationship with a second employee, sources say - Reuters EXCLUSIVE: Former Nvidia CEO Huang had a relationship with a second employee, sources say Reuters",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "448983c0ae27",
@@ -142,30 +94,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳在南韓人設全崩！昔炸雞高峰會、 帶老婆上綜藝放閃韓國人真實反應曝光 - 風傳媒 黃仁勳在南韓人設全崩！昔炸雞高峰會、 帶老婆上綜藝放閃韓國人真實反應曝光 風傳媒",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "542efdf7284b",
-      "status": "low-confidence",
-      "category": "媒體公開行程候選",
-      "confidence": 64,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Nvidia board meeting to decide CEO Jensen Huang’s fate stretches into evening - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NaFFJVUxuMG1NR25FakxCNU9rUnpXUEl0UVE4ZTJUS0VUN2lEWjlsQVVJRTdMUWt1Vkd1RUsxcjZKa3JCaWFWN0JYbXk0TWpUM3M4SVQ1OGlJaTNQYWJsRnZVczF4NVpyeUZIQTVUQnRYVS0xX2RSQWhGWGvSAYIBQVVfeXFMTzlFMjBCWFNWS05SRVh6Vnd1NzRXX0RieS11V0Z2NlRPWTdibkdVLVhQNjVhS000cU44YXRGTXptbWdGT1NzbWhHQjdDbmtYZURqcy1IVlBIRG1ka1NmTElLZDY5ZGFUNWVzcWJJMERLczk2Mk9ZbDJjWGs3eTZERWt1dw?oc=5",
-      "publishedAt": "2026-11-11T08:00:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang"
-      ],
-      "matchedEventKeywords": [
-        "meeting"
-      ],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Nvidia board meeting to decide CEO Jensen Huang’s fate stretches into evening - CNBC Nvidia board meeting to decide CEO Jensen Huang’s fate stretches into evening CNBC",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "e11f3a6a5e63",
@@ -192,32 +121,7 @@
         "吃"
       ],
       "summary": "黃仁勳認偷吃！訪韓抱美女「開黃腔」黑歷史遭挖全網炸鍋 - Yahoo新聞 黃仁勳認偷吃！訪韓抱美女「開黃腔」黑歷史遭挖全網炸鍋 Yahoo新聞",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "8fcbb2fa8640",
-      "status": "low-confidence",
-      "category": "媒體公開行程候選",
-      "confidence": 64,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Nvidia CEO Jensen Huang faces bipartisan congressional scrutiny over reported China spy link - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlFBMTZ4RFd1bzZnam9ka1FLSTYwWFBVYmt2aHpxZlJ4YnlpWGJabUZMVEt1cENPOU84VnhRLVJWM3YyaFlMeFNxNWExLUNqWk8wQ1NoTmdUZVY0ckpyUlJlVHc5aHZ0V1RtUmFib1J2Rl8waXBiLVZyNzZoNWU5N9IBhgFBVV95cUxNU0FTQkJMQ0dGNEU3MnBtbnk4UmwxMU1WUmZhaER0aFYwbk83a3RLdWVSb21VX3YwR3JMMUVUSUlzaXNFVFAyZUdPYXJUTkpFdWhOSGd2bG1HTEZONHlxek5GZ0o4b2ZFUktQOTBlS0JqUzRBVlUtLWdfYWFMTXZXVVBkZTJVdw?oc=5",
-      "publishedAt": "2026-11-08T08:00:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang",
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [
-        "CES"
-      ],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Nvidia CEO Jensen Huang faces bipartisan congressional scrutiny over reported China spy link - CNBC Nvidia CEO Jensen Huang faces bipartisan congressional scrutiny over reported China spy link CNBC",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "04aa1ba1ad54",
@@ -240,7 +144,72 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC Jensen Huang Joins Agent Safety Panel at GTC Washington, DC https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "2c4412014af5",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳參院作證重點一次看！認晶片遭走私 禁售後婚外情未斷 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qNmlzbHRzUjBmSXNKRFd1MnUzclJENkVEUjYzOHd2UkhKeHNVV1VKOFRrV2l4V2ZNemk2a2R1S3JsNFJDcW55SW1WOVdJRHVLN3dV?oc=5",
+      "publishedAt": "2026-12-04T02:04:55+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳參院作證重點一次看！認晶片遭走私 禁售後婚外情未斷 - UDN 黃仁勳參院作證重點一次看！認晶片遭走私 禁售後婚外情未斷 UDN",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "11a1eace7214",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: Jensen Huang",
+      "sourceType": "新聞彙整",
+      "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony - PBS",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5",
+      "publishedAt": "2026-12-03T23:28:51+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang",
+        "NVIDIA CEO",
+        "Nvidia CEO"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony - PBS 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony PBS",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "4a7bfd242af4",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: Jensen Huang",
+      "sourceType": "新聞彙整",
+      "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5",
+      "publishedAt": "2026-12-03T22:41:23+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The New York Times Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits The New York Times",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "4adf6753c27a",
@@ -263,7 +232,28 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "What we learned from Nvidia CEO Jensen Huang's Senate testimony - NPR What we learned from Nvidia CEO Jensen Huang's Senate testimony NPR",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "0449c5df73a4",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳：今後我會比以前更稱職，也會成為美國更好的合作夥伴 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNald0bFE2RUIwcERSQ290ekR0VzB2MGtJa0Y0Wmhya2VwTWVaeUlmSi01T1pSMFcxM0JsUUpFRkd5MHdBRlBYMXpWV3p1TENxZHRQR2dEYXpZOXJXVDF4d0kxR3ZnbjhvRzkwcFZFRFg0N09neU5oV2EtdFIyNmwteFlRc0lJMzBBVlUwN25HSEY1cnE2OW1nTEthdXBnLUFuR1VIbzNZSjU1eW5EUU1CaEpLSXpIRmlySkdGUm5BZzM4TWNqeFFFVEpnQi1SVHdEYnJBNGlBWVJ4SGthYWdvV1NEMTVMeVZaVm5vTXlQLUVvQjVVdFVOdFV1RHdLSWRpaUFqbWlxMXBfaElpZk1JVnVEcFB4RmdDQzVyQWFqdzQ3S00wVl9NWUpMeDN1ZEZ5MlpYRWZyRWNDS0NqOW9LcTVCanZ4SmFoRDVGeWdVRm80VkYyRTA5UEVndFFNUnpVVHhHMWxWb0lPeHhUWEM0Y3VRTHRmMktzOFE3bU5KQllySU9HSGRmNWZzUTRGNU14eW5mclEzRXowOC1CZVA4ZjBqaExFNFBJSUh3?oc=5",
+      "publishedAt": "2026-12-03T19:12:32+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳：今後我會比以前更稱職，也會成為美國更好的合作夥伴 - Yahoo股市 黃仁勳：今後我會比以前更稱職，也會成為美國更好的合作夥伴 Yahoo股市",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "1477fa425969",
@@ -284,7 +274,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳證實黃樂曾探詢加入輝達 稱兩人當時已分手 - Yahoo股市 黃仁勳證實黃樂曾探詢加入輝達 稱兩人當時已分手 Yahoo股市",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "d4848d7e8d7c",
@@ -305,72 +295,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled - PBS WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled PBS",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "fee8f2e7fe6d",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Jensen Huang Testimony: Highlights From a Blockbuster Hearing - Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWdoaW10T3RhU2lYYUJRbWo0REhZUTRfdnBuVVoxWkJhdzlwSmhBQWJSSFVkQ201R0FMdkRLTmxUbTROaEU5Slo1WWhiM2ZWWGUyeU8weUI4NGlCNlNRcFNvM1FXdFRPMS1RNzBYZ3g2ZS1jRnNRTVRONVl1MVh2V1BYWXM?oc=5",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Jensen Huang Testimony: Highlights From a Blockbuster Hearing - Time Magazine Jensen Huang Testimony: Highlights From a Blockbuster Hearing Time Magazine",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "bf73bfcb1875",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFFhcl9NYnI1MHhjelRDWWxQLXhrWFo1UWNoOFF3T05teURMZXJiajhxVDZOQmpKTnBzWnJlQmMxeVlsNllyd1BrN2ZKZzRSU1RYS0hra3Badm1yV1VHMXpSOVpuOXBNVlEtNkRjUV9xOTEzZEdYTWVvaXl1aTAzRng2Q0lnSTdpdEE?oc=5",
-      "publishedAt": "2026-12-03T16:27:50+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang",
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump - The New York Times Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump The New York Times",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "a4280f0bfb78",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "黃仁勳聽證會被輪番質詢！共和黨主席開嗆「別以為自己不可取代」：我不在乎你多有錢 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPSTFXemNpME1ZbGRIWXVuMXB4SGRYaXpsbjZQRWRyQWEzV2FVY3VBVk9JSFg2S1FMc3hFUlNHNEQ0ZEtvQUo1c1FIS1FGa1g0YTlzdVc2el9wUlpKWmk3VnhpUWhyUHdLaHkzZFZNS2VyamVUa3F1UERRS3VJdnUtTjU5MHU5dkZJVkhXWlZnQ3VmdVBJeFB5azVsU3dQekxkdkFhWDFtc0x1Z3V5T01wYk5IcGc2azluS0RlODlzOWQ3UmxGZjV1Z0JEZkFjQ3RYUEVIT29SU2hEQ0RoU1pzcGFoeFJSNndfYjdYQWtHU1Fzekd1cVRWTVFNSmU0ZlgyUm9xcTh5djRrUTFEalZjZHZWcXR0R1NHQjUzenpkV253QVN5X0RmaUxJYnZTVW51SkNHc3NxMlJpRWtwN09UREYyaDBtRXZ0SGprUFE1Z2hoYS1pTDNOMF9IeFU2VlIzdzZWdUdHMGFialFfdGkydW9EUkJzSXRNT0hmYzNEYU90ZS1vNldmTnVORXNjRmxZQ3JsenRXMFFNR3FkZzJBZzBUYVRLR3prc3o0bDBYRU8wUlVMZ0FtN1hjWHY5RkpqNnNlUlVpVG1SNzJaMGtEQ1oxRENXRkxJNkREazA4dzRKY3cta2VLTUY0R0Fzck85c1NUX3l4aDRWY0FoZUVHMTJBdw?oc=5",
-      "publishedAt": "2026-12-03T16:21:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "黃仁勳聽證會被輪番質詢！共和黨主席開嗆「別以為自己不可取代」：我不在乎你多有錢 - Yahoo股市 黃仁勳聽證會被輪番質詢！共和黨主席開嗆「別以為自己不可取代」：我不在乎你多有錢 Yahoo股市",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "582ef9d72596",
@@ -391,137 +316,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "誰在說謊？黃仁勳：我沒有透露我和黃樂發生過性關係 - Yahoo股市 誰在說謊？黃仁勳：我沒有透露我和黃樂發生過性關係 Yahoo股市",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "31fe6197263a",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "黃仁勳抵國會山莊 參院聽證會場外大排長龍 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Fd28tMXVTdTBBNGZEYnZFclRIQUZHdUJHZ0lzdldOSmZ6YXItbXZsVHJhZzNldjBUdXpXNm0tWkp2c0pGWllUV3pMcTlBckk?oc=5",
-      "publishedAt": "2026-12-03T14:52:12+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "黃仁勳抵國會山莊 參院聽證會場外大排長龍 - 鉅亨網 黃仁勳抵國會山莊 參院聽證會場外大排長龍 鉅亨網",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "6c9765ea3026",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "黃仁勳聽證前再添國安爭議！CNBC揭輝達晶片與伊朗襲美衛星關聯 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqOVNXQV9xNzVmdVRHbkVrUXI3Q1docE9BQ1hDNHJHaGQ4d2JHMFU1bzVoYXpLdmJiVjZ4TWFXYXczSW5HSWRWYlNKZjFudFk?oc=5",
-      "publishedAt": "2026-12-03T13:30:05+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "黃仁勳聽證前再添國安爭議！CNBC揭輝達晶片與伊朗襲美衛星關聯 - 鉅亨網 黃仁勳聽證前再添國安爭議！CNBC揭輝達晶片與伊朗襲美衛星關聯 鉅亨網",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "3aaf0cf3b412",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBjcDdaS0hZYm1Dc3JoVXU1LWxjY3AtYlNkQU5JZDNWRkV1OFZDejNOMnppWjdoRUlyZGRxZUlxSGFaaXdNS3RSclZRMlpnWUZYdkhwTzA2Vm55WGhKOThGMTNjbDcwU2FZTDR0M2oxclZ3NGhSYlYxWERqYUdqcHpNQkV3OWxUVTZfQThqSmJfSmtYeUpuZlhTQmwxS3BWTkl6Y3BhTFlqMl9Qc3FsRjd4U3RCYUhHME5EVnBIbEh5eE9kSThhNk4wY2JubTFMWjBoOTdfSU5fY3ZS?oc=5",
-      "publishedAt": "2026-12-03T12:13:25+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang",
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony - Yahoo Finance Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony Yahoo Finance",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "2192bfa4ca3f",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "今晚11點見真章！黃仁勳首場國會公開聽證 三大爭議一次攤開 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vYkdhT1dTOGZTcVBjeE1OdkMzOGxhZHl0YnE5TzZwU1l5NW8yRE1ocnk2WHFYM2JLTnJVbVZfYzlwQks5QmxYY1U2NA?oc=5",
-      "publishedAt": "2026-12-03T11:17:39+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "今晚11點見真章！黃仁勳首場國會公開聽證 三大爭議一次攤開 - 鉅亨網 今晚11點見真章！黃仁勳首場國會公開聽證 三大爭議一次攤開 鉅亨網",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "24fdfdafb901",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T0pxcVB3TG9KLUE4S2RwTVRFZHJ2NXJDMUlEWVlFSjlZYV8zRkR2blFzZWpqRnRYSHJpMzJvYW5DWm9HUF9CN0hJV0tTVGF3dmpPTFU0NUZWdnc?oc=5",
-      "publishedAt": "2026-12-03T10:18:30+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker - BBC Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker BBC",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
-    },
-    {
-      "id": "51ca15bdbd23",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing - Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0hXdWZSbXhiUUlpR1ZRME1IZU5VS3NLQ3NGTElPS1V3eUlqSEoxZmhtQjc4ZkxheXllemp1SnJxUnRTbEtsZTh0UThHdzQyeWd1RC1aR0tLX0NJaVViaTlYc3g3MmpHQVNNSHl5MlNMc0gtNVB0aldnZi1nWkRDSlF0ck9EcVVjOXpsRHBGek10eFItQV94dnBhenA?oc=5",
-      "publishedAt": "2026-12-03T10:00:37+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang",
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing - Time Magazine Nvidia CEO Jensen Huang to Face Senators in Televised Hearing Time Magazine",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     },
     {
       "id": "4924c152ec30",
@@ -544,7 +339,196 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia CEO Jensen Huang testifies to Senate committee - NPR Nvidia CEO Jensen Huang testifies to Senate committee NPR",
-      "capturedAt": "2026-12-03T21:15:42.868212+00:00"
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "0bd1f66c0f66",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "多位大咖CEO聽證後下台！黃仁勳週四赴國會能否化解危機？ - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IdjRHaG9OcElTSHJxZnZKbDNMcDJLN3BFdkZlMnZmcUdTZU1fMXFBZzV6RjI1S2d6RElhZFBBQVp1QTJ3ZDZVUEQ0NA?oc=5",
+      "publishedAt": "2026-12-03T04:20:04+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "多位大咖CEO聽證後下台！黃仁勳週四赴國會能否化解危機？ - 鉅亨網 多位大咖CEO聽證後下台！黃仁勳週四赴國會能否化解危機？ 鉅亨網",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "8590e65275bb",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳 韓國",
+      "sourceType": "新聞彙整",
+      "title": "本周基金市場前瞻 | 黃仁勳回任點燃 AI 反彈、PCE 升溫鎖定升息：全球科技、南韓與美國短債的攻守配置 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQREVtcnRMVllkLUp3c3gxRkpYVDVwMlZxNzhIVWpHNklyY2RSTHdaeEhfZndRbUVsRUlhYkNEVXlxbkVCTEZfdTBUVHRxT3VoeEs2Ujh3aUNtaG9nQzRDbHdmdUtfRV9VSV8yaWVQVElBbzg4QjVla1JQNHA0U0JNVkdyelRDVTFaRE5YUmM5OHRPUWRVdEg1d3ptTWxFLWdLVVB3RWt0Y0tPalJMREFUZWJUNjNwVUl1dHd5YlJSRUNQc0NsY3FTWDluMnktdDlJcWFnZ2NMYjFDSy1zTjhPT2dKdmtfNS1fVFRRVi1Ba2dyNWIxdHo5TUwyV1dnRVc2Ykh4Sk1VV3prR1VudHVyOWFFdlF0aDhyajBUMTNWSTg5VVd5WWZiSTVaOWpaOU5uRGRvRkJOd0RVTk9iTDJXYTdtX3ZzWFRibzlpaDNTMlRSZXFUNmdUSHVET09zUnRVbGV0UXpDVGpkRjJQd0ZEU2ZrY1MydTlCbmVQM3k4azRYY0Vya0hWM01YU0lQUDVBUG5hWDV2RVQ5THVBNkNodFRhLWhqSHNQV1N2ajJac0dNYjNqRlNGSVJfT0o4TXVsS0hnbWlYY0ZabXpxbmw2bkdJSURqeU9mZERKVzh5cVpURXpETnBCeWFHUHZ4YS1MTFp6Y0MzTTJOMG5nOExxaGxIVnhLZlBaZy1IRzVLc3ZGZVhVWnkyV3hDbFVGN0lCTlRrZzNlZEZYNWtHVDh0YloxOWpRaTJlRWE2STd1V1RsclRoRVVHWURON2daSmUzVzFDNWlqX1hXSU5aZlhXREJvNXg3dnQ4c0pESk53?oc=5",
+      "publishedAt": "2026-12-03T01:02:35+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "本周基金市場前瞻 | 黃仁勳回任點燃 AI 反彈、PCE 升溫鎖定升息：全球科技、南韓與美國短債的攻守配置 - 永豐金證券 本周基金市場前瞻 | 黃仁勳回任點燃 AI 反彈、PCE 升溫鎖定升息：全球科技、南韓與美國短債的攻守配置 永豐金證券",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "4ba9edaec306",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "誰在說謊？輝達法務長與黃仁勳證詞相互矛盾 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wdnhBSEstUHBuSExMMzE1NG5JaU1McklYb3ltVXlFdUNLM2RlSllzbXkwbjFndFFWUEgxTkU4X0hqRGhtZWtBZmhoZw?oc=5",
+      "publishedAt": "2026-12-03T00:05:15+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "誰在說謊？輝達法務長與黃仁勳證詞相互矛盾 - 鉅亨網 誰在說謊？輝達法務長與黃仁勳證詞相互矛盾 鉅亨網",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "7dbbef42872e",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳神操作曝光！花近千萬調虎離山甩媒體 但律師團慘被丟包在國會 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPOTVQZXNoODgxZGZZRFB6RGxVSFQ4ZTRJYzlSXzhZTnBFNlQ5OEUwLWFDWXNQT1VNU2FQb2JEbXp1ZWdKSHB6NW5wYVBQdmNydDdsNi01V1dnaHR6R0M3VVZPbndpR2FBcDJyTkJ1T3dBb01SajBJbEdkQU9DOThSREN2REZmRnRXZi1MMUk0NlJhdmtmejFlUjZPNTJoMGlyR3Rkc0Q0Q25sUWdSUVVwV01DZERZVlkzeVhzUG5yVEZGNDJoLUNkd2hxbkYzeFowZDFtQlRkeW8ySzM4a0ZIaDdqOTFRMmJMQ0tnUzV4S2xjamVVMVB3YWJoSmd5UlotcVFmbnlzRVFJNUhnVl94ZzNWblV0cklYTG9IeWlEN2R5R3hCQ2NKWHE1ZWFuT3R3clJnUl9vMi1SSmlyazlNRXptV1lnM3ZfbjAxZFRNcVpBQUYxdlI2WHJqZU1zV0ZYbmIzSEFiNUJvQkpJdUdNUUZDM2x0aVlkdDBtajBoRTg2YTFNSDNtY1RQajlxRm9nY0ZJSWw0VlpFU0pGT0pHbEpzaWZrb05xWC1tMzNqR2pJcmV2N1VUWXRYWktGdjNpNzR0V3l3?oc=5",
+      "publishedAt": "2026-12-02T11:15:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳神操作曝光！花近千萬調虎離山甩媒體 但律師團慘被丟包在國會 - Yahoo股市 黃仁勳神操作曝光！花近千萬調虎離山甩媒體 但律師團慘被丟包在國會 Yahoo股市",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "542c97cf3336",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: Jensen Huang",
+      "sourceType": "新聞彙整",
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5",
+      "publishedAt": "2026-12-02T10:11:12+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say CNBC",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "04127037bab6",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳第一戰沒有被KO！ 專家揭3關鍵：「這題」才是大麻煩 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQekFPNzFEZDdmUXI4R0hleWVxV2FLOUxVSlZqbDJ3RVBWazliZkJrM0E3NmhPREJkR3hhXzBfUFhpd2xUQlBxeTNwSU51WVhwN1ZoaXduZ1p3U1BQTTUyUk1pUXNydFlDYTlId21zWGdEVTV6US1MVVVrX0VNbkptSUxWQWdqTThIalVHSmRfMHJhUjA5U3RkM285RGZhZmtGVU9BUUFTbzUwdE1tM3oyUFpmSzZnRnNOV3V4SHUtLUJHRkk0eEhMS1VIaHFPLUlvWElmQWxWT2VPUGVCNVhsaWRaazlZYmxGTHFCVHp1MnRWZnRxVWc0X2UtTG9MbXFZV3piWDFiUWFmbC1yZTZhcE9zRE94TTNsT0pxV1c4X2UyeEl6VEk1dmg1R0t5a3BIZ0xUVmNRanh6SE1KUEhvSzY1QTEySmoyLVpsd1FsZ1Z5TFh4?oc=5",
+      "publishedAt": "2026-12-02T07:46:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳第一戰沒有被KO！ 專家揭3關鍵：「這題」才是大麻煩 - Yahoo股市 黃仁勳第一戰沒有被KO！ 專家揭3關鍵：「這題」才是大麻煩 Yahoo股市",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "a6ca626bc55a",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳手機、電腦「留在黃樂身旁」無人看管 美議員憂機密外洩 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQcXQ0V0Q5RktCbm9wWW44Tm84dE41Z0Uwak1rRUpTendyZE5fa0wzclRWZGxGXzVyOVp2RmFuY1FhRWZFUUNoNFlYdFFLNWFnNGVNRDJIeFA4NThqYmduWW40OUgzLVBNSkktc3dsRnhWQU9uaHpsT1hvYjZ5clZpM0YybkVuQXB6T3d1ZDhvUEtmd0lNak9fT2p3bC1URVN0WnViLXk5M2dDM2ZHMjhBVkgwUG9MSE55N3lfSGExNDVFLVRySVFSZ3ZyVndTWDRtRWhDaVk0YUprZTEwa2U1VlRJbUpDUTZReUlpTFh2b09qanIzZUlDSURNX21yQ0pGaXV5N05RTnhEQ0FBYUxDQl9fUVBjYk5ha1lyR0RfX2NrNmkwb3kweUpQLWZzdHN2bjhGaFVYVklsaFJfREIxZDl6d0stcG9LQjJEOVdSUVZLT2ZEcGVTb0tKWkFDLVZrSVNKWHd2VTY1OVNHdl9GX0lWT09QS2czNjdJVXpVSEhWY21IRjlHYk1uc0k?oc=5",
+      "publishedAt": "2026-12-02T05:31:41+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳手機、電腦「留在黃樂身旁」無人看管 美議員憂機密外洩 - Yahoo股市 黃仁勳手機、電腦「留在黃樂身旁」無人看管 美議員憂機密外洩 Yahoo股市",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "3ffb1059d516",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳國會應訊近12小時！美議員批對晶片國安風險「刻意視而不見」、跳針狂回「6個字」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOVV85U3FBeW9tbTc4ME1hakNOdHcyNDZkelZYR29LRVFhVVhRVHBsQmx5c1U3bzY2RkJPR1EzX216SG81RGlkVU16c1dTVXJwel9NR2hmQkRfNzV1VVV2cjNUNk5mOVFrbmlnZExuZkNzRk83Uk9tYzNwN3E0RmstQTF2MU9faXcxa0ZWdjJNMnI5QUFidkFrdkxpVF9EU0I2cF9pNHNkemFlU0UyYWJyRGhnUzRlRTM1dl9mX1dpT2drbVVId1VFdVFva2FMYnFHRjk0eHEyQ1B1TzBBRU1ZQTFlTWxZSVRyclJMTWJTTGdjcEpFbU1ZQnhGQ0puSy0tUURUdkpsN2hQQUVwbEZKT0U2Q2cxcXJtU1czTS1DZXNYc1VIWHUxNFBZOUhuc3k1SkE4bHJyYlpCS3NfcHRMUm9KbEdib2hjbUVGRVdpSEIzTW04d2w1WEFqdEZYbzhMNjdVNkZTN1kwVVA4eDNCYmcycHJBaVZfR0FVUWxzLXpienBVTGhZeHdIdjlVbFNTQ3lQUjdIMVBmdG91Yk90Z2JzTjctUkVLN0lxbE9BZllOLV9HRzVPVEczT1ZYeVBXanNWUF9DQ0taMFhBcUNGUEdwYzBOSUVYR3hNa0JzSkh4NS0wNk9xR2k3OFI2UzNxRzI3WURpX0FjTFpuTTNyTGlFNjR0S2ZPbnZWWGVYT2Nzaks5N1EzMkJHVEZsRXp1ZDZGUlc2SW91aW9UblBJdm15RQ?oc=5",
+      "publishedAt": "2026-12-02T04:56:10+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳國會應訊近12小時！美議員批對晶片國安風險「刻意視而不見」、跳針狂回「6個字」 - Yahoo股市 黃仁勳國會應訊近12小時！美議員批對晶片國安風險「刻意視而不見」、跳針狂回「6個字」 Yahoo股市",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
+    },
+    {
+      "id": "c39b0ecd164b",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳國會作證頻答「不記得、不知道」 美議員批對國安風險蓄意裝盲 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUcmhlZkttWThrTF9Mc3ZYdmNzSndtUGRsSHUxTk1jenVZbzVzU2haUnh4eE5pZHFtVzl6Qy10Rm5HUXZxUTIwTGZnUQ?oc=5",
+      "publishedAt": "2026-12-02T03:34:21+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳國會作證頻答「不記得、不知道」 美議員批對國安風險蓄意裝盲 - 鉅亨網 黃仁勳國會作證頻答「不記得、不知道」 美議員批對國安風險蓄意裝盲 鉅亨網",
+      "capturedAt": "2026-12-04T02:37:14.050378+00:00"
     }
   ],
   "errors": [
