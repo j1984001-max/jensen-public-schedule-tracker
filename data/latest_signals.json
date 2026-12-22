@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T02:57:00.852543+00:00",
+  "generatedAt": "2026-12-22T08:06:26.042348+00:00",
   "lookbackDays": 30,
   "notice": "自動抓取公開來源產生的訊號；高可信直接進正式時間線，低可信會標注，不代表即時位置。",
-  "publishedToTimeline": 5,
+  "publishedToTimeline": 7,
   "signals": [
     {
       "id": "3b6dcd272e96",
@@ -25,7 +25,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳獲邀仍缺席川普G20晚宴！最後一刻行程喊卡 前20分鐘還在「這裡」 - Yahoo股市 黃仁勳獲邀仍缺席川普G20晚宴！最後一刻行程喊卡 前20分鐘還在「這裡」 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "5bc4a6c6fbaf",
@@ -48,7 +48,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳最後一刻取消出席G20晚宴！ 知情人士曝他最新行蹤 - 自由財經 黃仁勳最後一刻取消出席G20晚宴！ 知情人士曝他最新行蹤 自由財經",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "1e082741c40a",
@@ -71,7 +71,30 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "輝達GTC、聽證會與出口數據齊聚，韓國股市迎「黃仁勳週」嚴陣以待 - BigGo 財經 輝達GTC、聽證會與出口數據齊聚，韓國股市迎「黃仁勳週」嚴陣以待 BigGo 財經",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
+    },
+    {
+      "id": "0aadab7eaa01",
+      "status": "low-confidence",
+      "category": "媒體公開行程候選",
+      "confidence": 64,
+      "sourceName": "Google News: Jensen Huang Korea",
+      "sourceType": "新聞彙整",
+      "title": "Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcU13U0h5cGNqeGh6cHlSZHpTZzU2QXpkNHdNOWR1QTl0XzFNcjBWWWZZdmZpVzRpcGNBbndJcmo1UmFsN0lEb2JCbC1hNVhNQWh5czUxXzRxSTVmZGtzaWFvNlhHNDZMTGlrdm05ODZXYzBlcTFYdDVQcm1UMTZfTmlIeWVHZnVBXzU1R2F6RHRvblJkMVB1YkRvQVBkclY2QTk5bXJRcW5XRVRFTjg2WnpOLWpuMU9xSV9aVUtqRDhCNnNHTWxKMy1QQk51bmta?oc=5",
+      "publishedAt": "2026-11-25T08:00:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang"
+      ],
+      "matchedEventKeywords": [
+        "CES"
+      ],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia - Korea JoongAng Daily Jensen Huang rejects succession plan, sticks to founder-centric management at Nvidia",
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "fd3f53e24585",
@@ -94,7 +117,30 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang tells staff that Nvidia doesn't need a succession plan - CNBC Jensen Huang tells staff that Nvidia doesn't need a succession plan CNBC",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
+    },
+    {
+      "id": "4fcbbe03e45c",
+      "status": "low-confidence",
+      "category": "媒體公開行程候選",
+      "confidence": 64,
+      "sourceName": "Google News: Jensen Huang Korea",
+      "sourceType": "新聞彙整",
+      "title": "'I made the deal': Trump says he pushed Nvidia to bring Jensen Huang back as CEO after meeting with Xi Jinping - Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMU12M2VucmUtZXdpQ0pfMDZVQWRfNHB3U0JqOUtDd19lNmpfQVEyOG9RR3dSUEpDUjdDbWVaRU12TDI1dVVTaDY3RVFhLTZaLXFueXNOVmFTR1lydjhBTDllSXRwb1lIeGtEOVZ4WWx4bnNEX1ppTlVTZ0dkakpFQ0pTZDJZTkhuS2U3R3FQMWJFNDE1TEwwM0xkTHM1XzczYzN0S3hDNmZCMnpXLWFyRHdlMnFwM2ZObDFQbmV1ZzN1eUhLWnk2Y3d4N3FJbFVlc3dCSFdPVlJkTHFIR1dBWWFWQ1RvMFN5YUJlaXVUdThxUQ?oc=5",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "Jensen Huang"
+      ],
+      "matchedEventKeywords": [
+        "meeting"
+      ],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "'I made the deal': Trump says he pushed Nvidia to bring Jensen Huang back as CEO after meeting with Xi Jinping - Korea JoongAng Daily 'I made the deal': Trump says he pushed Nvidia to bring Jensen Huang back as CEO after meeting with Xi Jinping Kor",
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "04aa1ba1ad54",
@@ -117,7 +163,28 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC Jensen Huang Joins Agent Safety Panel at GTC Washington, DC https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
+    },
+    {
+      "id": "11ad4e85b91f",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "黃仁勳最新發聲曝光！復職後首度受訪 談輝達下一步 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80dXhxVVJiVW01d19xbWlUSHJJSG9POFJuOG5MWWFRbUtyUXYwdWE1dXoyZ191ZnZnRXR1Qk11LTFRN0VHNS1tc3JucTZVZ2wyNmQ3cDhRUzM4b3BTVS1R0gFkQVVfeXFMUDBEZDBabjVzQndzdGRyUXNFWTlVT3ZOZGk2aF93SGVmMGMxQW8xN0VTdFBvZEdod2JfdVBDRktUX1FLTllRaVFEYnh0UF9FVmI3Q0F5VkoxYzNtR2RFZlRuZkJuRw?oc=5",
+      "publishedAt": "2026-12-22T02:57:56+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "黃仁勳最新發聲曝光！復職後首度受訪 談輝達下一步 - 自由財經 黃仁勳最新發聲曝光！復職後首度受訪 談輝達下一步 自由財經",
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "c119fe48b2c8",
@@ -138,7 +205,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳年終信曝光！「向輝達員工致歉」承諾一件事 - Yahoo股市 黃仁勳年終信曝光！「向輝達員工致歉」承諾一件事 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "d996746b39d8",
@@ -161,7 +228,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to emplo",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "6ccfd1b8940b",
@@ -184,7 +251,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees - CNBC Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday lett",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "ab986c9fcd18",
@@ -205,7 +272,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - The New York Times Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ The New York Times",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "e30884906c45",
@@ -226,16 +293,16 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳遭爆兩年前就不對勁！大咖鐵粉坦白「瞎了眼」曝驚人內幕 - 自由財經 黃仁勳遭爆兩年前就不對勁！大咖鐵粉坦白「瞎了眼」曝驚人內幕 自由財經",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
-      "id": "f3acc2dbe4da",
+      "id": "dba730b527ac",
       "status": "source-only",
       "category": "公開提及",
       "confidence": 48,
       "sourceName": "Google News: 黃仁勳",
       "sourceType": "新聞彙整",
-      "title": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 - UDN",
+      "title": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 - udn",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90UUkwcWJzSy0tSVNYU09kY2hjeHV6SncxMTRtSGxHUG1NYk9fbkxXbTNrLUktNzdMd2dtMVNVQlYwSTRSRjhSMmlUWUZVaHZZbUww0gFYQVVfeXFMT0lFajdad0tuMGctbThVYkVQTWtuVkdKc0pRV2U4VVQ4OTU0UFp1TnYybGQxdzR5enB0c3dscHpHWmNSVEdBVXdHcncxbW1zQU9HV1QySVlQYQ?oc=5",
       "publishedAt": "2026-12-20T04:03:44+00:00",
       "detectedDates": [],
@@ -246,8 +313,8 @@
       "privacyReviewFlags": [],
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
-      "summary": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 - UDN 美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 UDN",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "summary": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 - udn 美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」 udn",
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "b27e4d58d15b",
@@ -268,7 +335,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "今晨國際頭條／川普威脅從南韓撤軍 黃仁勳曾向拜登遊說中國政策 - ETtoday新聞雲 今晨國際頭條／川普威脅從南韓撤軍 黃仁勳曾向拜登遊說中國政策 ETtoday新聞雲",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "abc34019773d",
@@ -289,28 +356,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ - The Guardian Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ The Guardian",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
-    },
-    {
-      "id": "ab1a3f3cfced",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳 韓國",
-      "sourceType": "新聞彙整",
-      "title": "晶片是現代機關槍！川普再挺黃仁勳重掌輝達 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xRVg4SzM0TUdOSGtXLS0zc1I2LThiblVrUmpnM3hEcnVHV3VKQlpJOWJ4dnhucF9OV045Y3ZEVUdURzdkNmJYLUFiMHVZSVB5VkhZZGJaX3g2c01rNEdUc3c0UFQ?oc=5",
-      "publishedAt": "2026-12-16T12:15:03+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "晶片是現代機關槍！川普再挺黃仁勳重掌輝達 - 新唐人亞太電視台 晶片是現代機關槍！川普再挺黃仁勳重掌輝達 新唐人亞太電視台",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "89657bd2c9e8",
@@ -331,7 +377,28 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' - Yahoo Finance Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' Yahoo Finance",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
+    },
+    {
+      "id": "9cf9a98429a3",
+      "status": "source-only",
+      "category": "公開提及",
+      "confidence": 48,
+      "sourceName": "Google News: 黃仁勳",
+      "sourceType": "新聞彙整",
+      "title": "AI教父變多情種！黃仁勳閉門作證認桃花版圖橫跨歐亞 又一外遇對象國籍曝光 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQLXQ5SVVtaWlOZVFwLUpaRDVUM0pZRWIyakNnREtDdmp4aFdOYTQxOE4zdFdKUmYzVk9fcjFQaFd6MXNuV1dsbHZLdlFRQ2Z2djdRc3NmMVBIOGk1U3NVYl9kWUxJNi13VHRxeno5VkVMc2VxV1VNX3ZxQmNpRXZ3T0VLalFGVklIcHN0cExWaGx4aTZicFM4QXp5ajU4S2QwNzBJMUpiUXVRVmJiWmNqeWNTNGtaWTB4ZEFUMkh0eWNKS2ktREJNc3NkUEVYR291VDNtcmNGNW5IT09GSVB0YTE3QTIzSDhlOGNiTWdKMFhRTjV1b0lKSHpZenEzak9uendGYjNJSF84bVRjMXNDOTVXbEJtYmd3b3JiYklNRzZyb1YyM0VtTExVQXlvTEk3UHZFMDRBTGJMb2REcHljOTZiQ3pZTGZ3V1BqTmFWWjltbk9EWXNCYTdreUZVQ2h4c19DY3hQZnE3aGpUQ0ZoQUxXM3FKNVlTdWk3VExleklmbVpuM2dHRHVoSlRsazJQZnYtVDR1NW5oOW5jWld3em82NXVvaGNReUFLWTJySmhfei1rSkZDVXc0bXdwaWJxZ0xhV0hmNDFWUjVPZDlfQ3cxYUd6dw?oc=5",
+      "publishedAt": "2026-12-16T11:24:00+00:00",
+      "detectedDates": [],
+      "matchedKeywords": [
+        "黃仁勳"
+      ],
+      "matchedEventKeywords": [],
+      "privacyReviewFlags": [],
+      "blockedPrivacyFlags": [],
+      "publicContextFlags": [],
+      "summary": "AI教父變多情種！黃仁勳閉門作證認桃花版圖橫跨歐亞 又一外遇對象國籍曝光 - Yahoo股市 AI教父變多情種！黃仁勳閉門作證認桃花版圖橫跨歐亞 又一外遇對象國籍曝光 Yahoo股市",
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "8fcf348faef6",
@@ -352,7 +419,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting? - Al Jazeera Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting? Al Jazeera",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "ec60e3fb4b60",
@@ -373,7 +440,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "婚外情再爆「台灣女子」！黃仁勳有染對象名單一次看 人數直逼NBA先發陣容 - Yahoo股市 婚外情再爆「台灣女子」！黃仁勳有染對象名單一次看 人數直逼NBA先發陣容 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "8b86b6177ce4",
@@ -394,7 +461,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳認與台灣女子有性關係！國會閉門證詞曝光 恐陷偽證風暴 - Yahoo股市 黃仁勳認與台灣女子有性關係！國會閉門證詞曝光 恐陷偽證風暴 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "570857bb15a8",
@@ -415,7 +482,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "川普再挺黃仁勳！大讚晶片界「總統級人物」怕中國挖角 擔心輝達股價拖垮經濟 - Yahoo股市 川普再挺黃仁勳！大讚晶片界「總統級人物」怕中國挖角 擔心輝達股價拖垮經濟 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "b55726af9bea",
@@ -436,7 +503,7 @@
       "blockedPrivacyFlags": [],
       "publicContextFlags": [],
       "summary": "黃仁勳去中國並非不可能！ 川普：我不會押錯寶 - Yahoo股市 黃仁勳去中國並非不可能！ 川普：我不會押錯寶 Yahoo股市",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     },
     {
       "id": "ff405ae1590d",
@@ -461,81 +528,10 @@
         "吃"
       ],
       "summary": "黃仁勳偷吃再爆震撼彈！傳認了與台灣女子「有鬼」 - 自由財經 黃仁勳偷吃再爆震撼彈！傳認了與台灣女子「有鬼」 自由財經",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
-    },
-    {
-      "id": "ca9db423a353",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "紐時：黃仁勳認與更多外籍人士有性關係包括一名在台女性| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvbFUtcmJoRnI0SzlxZENaREg0NzAwNW1LWmliMy04cGRnSFp5WFc0YVdtQXEwZU0zdnJPNzNKM05ZYnluNzBuc1AwM2lHel95OWF4NGVrSzJEWjVtVU1z?oc=5",
-      "publishedAt": "2026-12-16T01:38:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "紐時：黃仁勳認與更多外籍人士有性關係包括一名在台女性| 國際 - 中央社 CNA 紐時：黃仁勳認與更多外籍人士有性關係包括一名在台女性| 國際 中央社 CNA",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
-    },
-    {
-      "id": "40fe5116df1e",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: 黃仁勳",
-      "sourceType": "新聞彙整",
-      "title": "紐時：黃仁勳認了「在台灣有性關係對象」 - ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSDlZNHJJcVpmT095QlZTVVlqTTJsTEtNVEZXTDktMmYxZ19XYnMza25ETzFGeldJN2hnV2xLVTh6UDZDQU42SzJ5bEdNaUNBQ0U5UVRPcU5GVHJYckHSAUtBVV95cUxQMHhQYjlNRUdETDRtTklpalo0YXBwa3BJY09kREpneFpwcUQxZjNYVEpBVkoza0lkR3BRUU52MUN5UUdnczg1a0dELXc?oc=5",
-      "publishedAt": "2026-12-16T01:33:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "黃仁勳"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "紐時：黃仁勳認了「在台灣有性關係對象」 - ETtoday新聞雲 紐時：黃仁勳認了「在台灣有性關係對象」 ETtoday新聞雲",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
-    },
-    {
-      "id": "9382dcee61f7",
-      "status": "source-only",
-      "category": "公開提及",
-      "confidence": 48,
-      "sourceName": "Google News: Jensen Huang",
-      "sourceType": "新聞彙整",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5",
-      "publishedAt": "2026-12-16T01:14:00+00:00",
-      "detectedDates": [],
-      "matchedKeywords": [
-        "Jensen Huang",
-        "NVIDIA CEO",
-        "Nvidia CEO"
-      ],
-      "matchedEventKeywords": [],
-      "privacyReviewFlags": [],
-      "blockedPrivacyFlags": [],
-      "publicContextFlags": [],
-      "summary": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang CNBC",
-      "capturedAt": "2026-12-22T02:57:00.852552+00:00"
+      "capturedAt": "2026-12-22T08:06:26.042361+00:00"
     }
   ],
   "errors": [
-    {
-      "sourceName": "Google News: Jensen Huang Korea",
-      "sourceType": "新聞彙整",
-      "url": "https://news.google.com/rss/search?q=%22Jensen%20Huang%22%20%28Korea%20OR%20Seoul%20OR%20Samsung%20OR%20Hyundai%20OR%20LG%20OR%20%22SK%20Hynix%22%29%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "sourceName": "COMPUTEX",
       "sourceType": "主辦方",
